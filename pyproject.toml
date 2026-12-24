@@ -1,0 +1,9 @@
+[project]
+name = "jagadish-ai-launch-approval-redflag-lab"
+version = "0.1.0"
+description = "Fictional offline approval gate: policy, owner, records, legal sign-off and red-flag pause"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
